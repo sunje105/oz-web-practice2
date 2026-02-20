@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <button>누르기 전</button> -->
+    <input type="text" id="name", placeholder="이름 입력.">
+    <div id="preview"></div>
+    <script>
+        // const button = document.querySelector('button');
+        // function clickButton() {
+        //     button.textContent = '클릭 됨';
+        // }
+        // button.addEventListener('click',clickButton);
+        const inputTag = document.querySelector("#name");
+        const divTag = document.querySelector("#preview");
+
+        inputTag.addEventListener("input", function () {
+            divTag.textContent = inputTag.value;
+        });
+    </script>
+</body>
+</html>
